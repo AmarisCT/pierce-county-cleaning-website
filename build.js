@@ -296,6 +296,7 @@ ${verify}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Jost:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 ${structuredData(file, meta, body, metas)}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="8f2c6503-a3b6-4358-bc12-5c25381f39a4" data-domains="amarisct.github.io" data-exclude-search="true" data-exclude-hash="true" data-tag="pierce-county-cleaning"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
